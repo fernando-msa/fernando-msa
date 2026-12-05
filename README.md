@@ -76,7 +76,7 @@ while architecting scalable SaaS platforms, AI systems and offline-first softwar
 
 #### 🌐 Web Apps & Community
 
-- **[auxilia-app](https://github.com/fernando-msa/auxilia-app)** — [Live](https://auxilia-app.vercel.app)  
+- **auxilia-app** (private repo) — [Live](https://auxilia-app.vercel.app)  
   Next.js 15 PWA for the Salesian Movimento Auxilia Brasil, with Supabase RLS across three modules (PSA, Together, Missões).  
   ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
 
@@ -84,7 +84,7 @@ while architecting scalable SaaS platforms, AI systems and offline-first softwar
   Next.js 14 PWA for the Billings Ovulation Method, with Supabase auth, VAPID push notifications, and cron-based reminders.  
   ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 
-- **[infrapulse-social](https://github.com/fernando-msa/InfraPulse-Social)**  
+- **[InfraPulse-Social](https://github.com/fernando-msa/InfraPulse-Social)**  
   GovTech platform (NestJS + Next.js + FastAPI) integrating six Brazilian public data connectors for Sergipe.  
   ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 
