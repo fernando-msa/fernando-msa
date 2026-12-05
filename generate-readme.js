@@ -51,17 +51,13 @@ const SKIP = [USERNAME, 'fernando-msa'];
 
 // Repositórios já destacados nas seções principais
 const FEATURED_NAMES = new Set([
-  'metrics-compliance-agent',
   'windows-compliance-agent',
   'terraform-hama-iac-governance',
   'secpolicy-hama',
   'auxilia-app',
-  'mob-app',
   'billings-life',
-  'infrapulse-social',
   'InfraPulse-Social',
   'prime-pet',
-  'HelpDesk-SergipeTec',
   'opsboard',
   'firewallwatch',
   'hama-apps-script-automations',
@@ -230,7 +226,7 @@ ${fjjSection}
 
 #### 🌐 Web Apps & Community
 
-- **[auxilia-app](https://github.com/fernando-msa/auxilia-app)** — [Live](https://auxilia-app.vercel.app)  
+- **auxilia-app** (private repo) — [Live](https://auxilia-app.vercel.app)  
   Next.js 15 PWA for the Salesian Movimento Auxilia Brasil, with Supabase RLS across three modules (PSA, Together, Missões).  
   ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
 
@@ -238,7 +234,7 @@ ${fjjSection}
   Next.js 14 PWA for the Billings Ovulation Method, with Supabase auth, VAPID push notifications, and cron-based reminders.  
   ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 
-- **[infrapulse-social](https://github.com/fernando-msa/InfraPulse-Social)**  
+- **[InfraPulse-Social](https://github.com/fernando-msa/InfraPulse-Social)**  
   GovTech platform (NestJS + Next.js + FastAPI) integrating six Brazilian public data connectors for Sergipe.  
   ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 
